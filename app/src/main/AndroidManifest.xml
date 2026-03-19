@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FutbLink">
+
+        <activity
+            android:name=".PantallaInicio"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".PantallaRegistro" android:exported="false" />
+        <activity android:name=".PantallaUsuario" android:exported="false" />
+        <activity android:name=".PantallaPrincipalClub" android:exported="false" />
+        <activity android:name=".PantallaEditarCV" android:exported="false" />
+        <activity android:name=".PantallaVideo" android:exported="false" />
+        <activity android:name=".PantallaDetallesJugador" android:exported="false" />
+        <activity android:name=".PantallaHacerOferta" android:exported="false" />
+        <activity android:name=".VerOferta" android:exported="false" />
+
+    </application>
+
+</manifest>

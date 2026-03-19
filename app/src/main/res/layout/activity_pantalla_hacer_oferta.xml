@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="PROPUESTA OFICIAL"
+        android:textColor="#FFEB3B"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nombre del Equipo:"
+        android:textColor="#FFEB3B"
+        android:textSize="14sp" />
+    <EditText
+        android:id="@+id/equipOferta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ej: Real Madrid Juvenil A"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#999999"
+        android:backgroundTint="#FFEB3B"
+        android:layout_marginBottom="25dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Condiciones de Estudios:"
+        android:textColor="#FFEB3B"
+        android:textSize="14sp" />
+    <EditText
+        android:id="@+id/etEstudiosOferta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ej: Beca escolar, transporte..."
+        android:textColor="#FFFFFF"
+        android:textColorHint="#999999"
+        android:backgroundTint="#FFEB3B"
+        android:layout_marginBottom="25dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Condiciones de Vivienda:"
+        android:textColor="#FFEB3B"
+        android:textSize="14sp" />
+    <EditText
+        android:id="@+id/etViviendaOferta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ej: Residencia del club, piso compartido..."
+        android:textColor="#FFFFFF"
+        android:textColorHint="#999999"
+        android:backgroundTint="#FFEB3B"
+        android:layout_marginBottom="50dp" />
+
+    <Button
+        android:id="@+id/btnEnviarOferta"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="ENVIAR AL JUGADOR"
+        android:backgroundTint="#FFEB3B"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginBottom="15dp" />
+
+    <TextView
+        android:id="@+id/tvCancelarOferta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="CANCELAR"
+        android:textColor="#FFEB3B"
+        android:textStyle="bold"
+        android:padding="10dp" />
+
+</LinearLayout>

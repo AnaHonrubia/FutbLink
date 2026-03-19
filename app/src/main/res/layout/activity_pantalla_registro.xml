@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="30dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FUTBLINK"
+            android:textSize="40sp"
+            android:textColor="#FFEB3B"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="REGISTRO DE USUARIO"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="25dp" />
+
+        <EditText
+            android:id="@+id/editTextNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre completo"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#999999"
+            android:backgroundTint="#FFEB3B"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/editTextCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Correo electrónico"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#999999"
+            android:backgroundTint="#FFEB3B"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/editTextContraseña"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contraseña"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#999999"
+            android:backgroundTint="#FFEB3B"
+            android:inputType="textPassword"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/editTextConfirmarContraseña"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirmar contraseña"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#999999"
+            android:backgroundTint="#FFEB3B"
+            android:inputType="textPassword"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/editTextFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Fecha nacimiento (DD/MM/AAAA)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#999999"
+            android:backgroundTint="#FFEB3B"
+            android:inputType="date"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/editTextTelefono"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Teléfono de contacto"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#999999"
+            android:backgroundTint="#FFEB3B"
+            android:inputType="phone"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿QUÉ ERES EN FUTBLINK?"
+            android:textColor="#FFEB3B"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <RadioGroup
+            android:id="@+id/rgRol"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="25dp">
+
+            <RadioButton
+                android:id="@+id/rbJugador"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="JUGADOR"
+                android:textColor="#FFFFFF"
+                android:buttonTint="#FFEB3B"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbClub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OJEADOR"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="20dp"
+                android:buttonTint="#FFEB3B" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnRegistrarse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FINALIZAR REGISTRO"
+            android:textColor="#000000"
+            android:backgroundTint="#FFEB3B"
+            android:textStyle="bold"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnVolverInicio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ya tengo cuenta. Volver"
+            android:textColor="#FFEB3B"
+            android:background="@android:color/transparent"
+            android:textAllCaps="false"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+</ScrollView>

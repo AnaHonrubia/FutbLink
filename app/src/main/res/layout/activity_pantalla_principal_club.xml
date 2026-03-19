@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="25dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_centerInParent="true">
+
+        <TextView
+            android:id="@+id/tvLogoClub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FUTBLINK"
+            android:textSize="36sp"
+            android:textColor="#FFEB3B"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PANEL DE CLUB"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="30dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvJugadores"
+            android:layout_width="match_parent"
+            android:layout_height="350dp"
+            android:layout_marginBottom="30dp" />
+
+        <Button
+            android:id="@+id/btnCerrarSesionClub"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CERRAR SESIÓN"
+            android:backgroundTint="#FFEB3B"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</RelativeLayout>

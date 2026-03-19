@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="25dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tvTituloCV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MI CURRÍCULUM"
+            android:textColor="#FFEB3B"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginTop="60dp"
+            android:layout_marginBottom="40dp" />
+
+        <EditText
+            android:id="@+id/etEquipoActual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Equipo Actual"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#999999"
+            android:backgroundTint="#FFEB3B"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Posición en el campo"
+            android:textColor="#FFEB3B"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spinnerPosicion"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#FFEB3B"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Categoría actual"
+            android:textColor="#FFEB3B"
+            android:layout_marginBottom="5dp" />
+
+        <Spinner
+            android:id="@+id/spinnerCategoria"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="#FFEB3B"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pierna hábil"
+            android:textColor="#FFEB3B"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgPierna"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal"
+            android:layout_marginBottom="25dp">
+
+            <RadioButton
+                android:id="@+id/rbDiestro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Diestro"
+                android:textColor="#FFFFFF"
+                android:buttonTint="#FFEB3B"/>
+
+            <RadioButton
+                android:id="@+id/rbZurdo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Zurdo"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="30dp"
+                android:buttonTint="#FFEB3B"/>
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/etAltura"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Altura (cm)"
+            android:inputType="number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#999999"
+            android:backgroundTint="#FFEB3B"
+            android:layout_marginBottom="30dp" />
+
+        <Button
+            android:id="@+id/btnGuardarCV"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="GUARDAR DATOS"
+            android:backgroundTint="#FFEB3B"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+</ScrollView>
